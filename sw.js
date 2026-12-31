@@ -1,4 +1,4 @@
-const tag='forma-1798694754321'
+const tag='forma-1798709840836'
 self.oninstall=e=>e.waitUntil(caches.open(tag).then(c=>c.addAll(["./","Apache-2.0.txt","NOTICES.txt","THREE-LICENSE.txt","app.js","fit.js","glr.tflite","icon.png","index.html","litert_wasm_internal.js","litert_wasm_internal.wasm","manifest.webmanifest","small.png","style.css","data/01-girl.gz","data/02-boy.gz","data/04-plus-woman.gz","data/05-man.gz","data/06-stocky-man.gz","data/Avery.gz","data/Piper.gz","data/bank.gz","data/identity.gz","data/info.json","data/pose0.webp","data/pose1.webp","data/pose2.webp"])).then(()=>self.skipWaiting()))
 self.onactivate=e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('forma-')&&k!==tag).map(k=>caches.delete(k)))).then(()=>clients.claim()))
 self.onfetch=e=>{if(e.request.method==='GET'&&new URL(e.request.url).origin===location.origin)e.respondWith(caches.open(tag).then(c=>c.match(e.request,{ignoreSearch:true})).then(r=>r||fetch(e.request)))}

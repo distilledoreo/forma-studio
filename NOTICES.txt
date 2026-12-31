@@ -1,0 +1,5 @@
+Forma local build. Keep model assets subject to their original terms.
+Google LiteRT.js 2.6.0 and LiteRT WebAssembly runtime, Apache License 2.0.
+Three.js and its addons, MIT license.
+Google GNM v4 and GLR assets from the local character-kit weights.
+Example images and generated rig templates from the local Forma workspace.
